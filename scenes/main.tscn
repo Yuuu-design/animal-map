@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/world_root.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/pet.tscn" id="2"]
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1")
+
+[node name="PetDoudou" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0.6, 26)
+display_name = "豆豆"
+body_scale = 1.0
+
+[node name="PetTuanzi" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.6, 23)
+display_name = "团子"
+body_scale = 0.62
+fur_tint = Color(1, 0.94, 0.87, 1)
+speed_walk = 0.95
+speed_trot = 2.3
+radius = 0.24
+body_height = 0.58
+wag_amp = 0.07

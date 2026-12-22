@@ -1,2 +1,6 @@
 # Normalize EOL for all files that Git considers text files.
 * text=auto eol=lf
+data/geo.bin filter=lfs diff=lfs merge=lfs -text
+data/tex* filter=lfs diff=lfs merge=lfs -text
+audio/**/*.wav filter=lfs diff=lfs merge=lfs -text
+shots/**/* filter=lfs diff=lfs merge=lfs -text

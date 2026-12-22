@@ -1,3 +1,20 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+# 无头运行/导入时产生的临时目录与日志（不是工程内容）
+_appdata/
+_localappdata/
+_import.log
+.tmp/
+
+# 跑图临时图与日志
+shots/_*.png
+shots/_*.txt
+
+# 大体积二进制不进库（协作时另发）
+# data/geo.bin 196MB：GitHub 单文件上限 100MB，改用 Release 附件分发
+data/geo.bin
+# 验收截图 81MB：本机留存，不入库
+shots/
+_push.log
