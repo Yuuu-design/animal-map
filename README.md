@@ -9,10 +9,15 @@
 
 ## 首次运行（重要）
 
-场景几何被打包成 `data/geo.bin`（196 MB）。它**不在仓库里**（超过 GitHub 单文件 100 MB 上限，走 Git LFS 会吃掉每月 1 GB 下载配额），请从 Releases 下载后放到：
+场景几何被打包成 `data/geo.bin`（196 MB）。它**不在仓库里**（超过 GitHub 单文件 100 MB 上限，走 LFS 还会吃掉每月 1 GB 下载配额），放在 Release 附件里：
 
-```
-data/geo.bin
+- 下载页：<https://github.com/Yuuu-design/animal-map/releases/tag/v0.1-assets>
+- 直链：<https://github.com/Yuuu-design/animal-map/releases/download/v0.1-assets/geo.bin>
+
+解压/下载后放到 `data/geo.bin`：
+
+```bash
+curl -L -o data/geo.bin https://github.com/Yuuu-design/animal-map/releases/download/v0.1-assets/geo.bin
 ```
 
 放好后再用 Godot 打开工程，否则世界会加载不出来（日志里 `[bundle]` 会报找不到文件）。
